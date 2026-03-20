@@ -1,0 +1,2 @@
+uvicorn brain:app --reload
+npm run dev
